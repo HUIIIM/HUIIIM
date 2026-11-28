@@ -84,13 +84,13 @@ jobs:
           claude_args: >-
             --allowedTools "Read,Glob,Grep,Write,Edit,Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(git show:*),Bash(git branch:*),Bash(git checkout:*),Bash(git switch:*),Bash(git add:*),Bash(git rm:*),Bash(git mv:*),Bash(git commit:*),Bash(git fetch:*),Bash(git pull:*),Bash(git push:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh pr view:*),Bash(gh pr create:*),Bash(gh pr comment:*),Bash(gh pr diff:*)"
 
-            - name: Dump Claude execution output (L-6 diagnostic, temporary)
-                    if: always()
-                            run: |
-                                      f=$(find "${RUNNER_TEMP}" -name 'claude-execution-output.json' 2>/dev/null | head -1)
-                                                echo "execution output file: $f"
-                                                           if [ -n "$f" ]; then cat "$f"; else echo "NOT FOUND"; ls -la "${RUNNER_TEMP}" || true; fi
-                                                          - name: Mark jarvis-task outcome
+      - name: Dump Claude execution output (L-6 diagnostic, temporary)
+        if: always()
+        run: |
+          f=$(find "${RUNNER_TEMP}" -name 'claude-execution-output.json' 2>/dev/null | head -1)
+          echo "execution output file: $f"
+          if [ -n "$f" ]; then cat "$f"; else echo "NOT FOUND"; ls -la "${RUNNER_TEMP}" || true; fi
+      - name: Mark jarvis-task outcome
         if: always() && github.event_name == 'issues' && github.event.action == 'labeled'
         env:
           GH_TOKEN: ${{ github.token }}
