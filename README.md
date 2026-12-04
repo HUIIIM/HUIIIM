@@ -29,11 +29,11 @@
 <a href="https://demo.vertciti.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-echowatch-dark.png">
-    <img alt="EchoWatch — Live demo; source private. Self-hosted media monitoring that opens with a verdict. Python, FastAPI, SQLite FTS5." src="assets/card-echowatch-light.png" width="100%">
+    <img alt="EchoWatch — Live demo; open source (MIT). Self-hosted media monitoring that opens with a verdict. Python, FastAPI, SQLite FTS5." src="assets/card-echowatch-light.png" width="100%">
   </picture>
 </a>
 
-**Live** — self-hosted media monitoring that opens with a verdict. [Live sandbox](https://demo.vertciti.com); source private.
+**Live** — self-hosted media monitoring that opens with a verdict. [Live sandbox](https://demo.vertciti.com) · [Repository](https://github.com/HUIIIM/echowatch) — open source (MIT), v1.0.0.
 <a href="https://vertciti.com/business/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-miao-ai-dark.png">
