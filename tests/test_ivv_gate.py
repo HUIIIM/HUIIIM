@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from ivv_gate import Comment, parse_assessors, to_comment, verdict_state
 
-SHA = "b6b16f8137e51e19764dadf12cfeef536dfd79e3"
+SHA = "bedda4df97878a21519f467e7b38f12b8960a21f"
 ASSESSORS = parse_assessors(None)  # default: github-actions[bot]
 BOT = "github-actions[bot]"
 
@@ -27,26 +27,26 @@ class Gate(unittest.TestCase):
         self.assertEqual(state([Comment("LGTM", BOT)]), "pending")
 
     def test_pass_for_head(self):
-        self.assertEqual(state([verdict("b6b16f8", "PASS")]), "success")
+        self.assertEqual(state([verdict("bedda4d", "PASS")]), "success")
 
     def test_na_counts_as_pass(self):
-        self.assertEqual(state([verdict("b6b16f8", "N/A（本 PR 不涉及任何条款）")]), "success")
+        self.assertEqual(state([verdict("bedda4d", "N/A（本 PR 不涉及任何条款）")]), "success")
 
     def test_fail_for_head(self):
-        self.assertEqual(state([verdict("b6b16f8", "FAIL（MUST 未过 2 条）")]), "failure")
+        self.assertEqual(state([verdict("bedda4d", "FAIL（MUST 未过 2 条）")]), "failure")
 
     def test_verdict_for_old_head_does_not_count(self):
         self.assertEqual(state([verdict("865fce8", "PASS")]), "pending")
 
     def test_latest_verdict_wins(self):
-        self.assertEqual(state([verdict("b6b16f8", "FAIL（1）"), verdict("b6b16f8", "PASS")]), "success")
+        self.assertEqual(state([verdict("bedda4d", "FAIL（1）"), verdict("bedda4d", "PASS")]), "success")
 
     def test_ascii_colon_accepted(self):
-        c = verdict("b6b16f8", "PASS")
+        c = verdict("bedda4d", "PASS")
         self.assertEqual(state([Comment(c.body.replace("：", ":"), BOT)]), "success")
 
     def test_heading_mid_text_is_ignored(self):
-        self.assertEqual(state([Comment("see ### 独立评估 · SOTA v1.0 · b6b16f8 判定：PASS", BOT)]), "pending")
+        self.assertEqual(state([Comment("see ### 独立评估 · SOTA v1.0 · bedda4d 判定：PASS", BOT)]), "pending")
 
 
 class Independence(unittest.TestCase):
@@ -54,20 +54,20 @@ class Independence(unittest.TestCase):
 
     def test_author_pass_stays_pending(self):
         # Every authoring session here comments as the repository owner.
-        self.assertEqual(state([verdict("b6b16f8", "PASS", author="HUIIIM")]), "pending")
+        self.assertEqual(state([verdict("bedda4d", "PASS", author="HUIIIM")]), "pending")
 
     def test_author_pass_cannot_override_assessor_fail(self):
-        comments = [verdict("b6b16f8", "FAIL（1）"), verdict("b6b16f8", "PASS", author="HUIIIM")]
+        comments = [verdict("bedda4d", "FAIL（1）"), verdict("bedda4d", "PASS", author="HUIIIM")]
         self.assertEqual(state(comments), "failure")
 
     def test_assessor_app_slug_counts(self):
-        self.assertEqual(state([verdict("b6b16f8", "PASS", author="someone", app="ivv-assessor")],
+        self.assertEqual(state([verdict("bedda4d", "PASS", author="someone", app="ivv-assessor")],
                                assessors=parse_assessors("ivv-assessor")), "success")
 
     def test_edited_verdict_counts(self):
         # Verdicts arrive as a placeholder comment edited in place (#38); the
         # gate no longer sees edits, only identity and the bound head sha.
-        raw = {"body": verdict("b6b16f8", "PASS").body, "user": {"login": BOT},
+        raw = {"body": verdict("bedda4d", "PASS").body, "user": {"login": BOT},
                "created_at": "2026-11-09T02:03:47Z", "updated_at": "2026-11-09T02:04:40Z"}
         self.assertEqual(state([to_comment(raw)]), "success")
 
@@ -75,7 +75,7 @@ class Independence(unittest.TestCase):
         self.assertEqual(state([verdict("865fce8", "PASS")]), "pending")
 
     def test_edited_non_assessor_still_ignored(self):
-        raw = {"body": verdict("b6b16f8", "PASS").body, "user": {"login": "HUIIIM"},
+        raw = {"body": verdict("bedda4d", "PASS").body, "user": {"login": "HUIIIM"},
                "created_at": "2026-11-09T02:03:47Z", "updated_at": "2026-11-09T02:04:40Z"}
         self.assertEqual(state([to_comment(raw)]), "pending")
 
