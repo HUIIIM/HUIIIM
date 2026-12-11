@@ -55,7 +55,7 @@
 
 ## Standards work
 
-Participates in [3GPP](https://www.3gpp.org) working on 6G core network standards; founder of vertciti, building N=1 personal AI infrastructure.
+Participates in [3GPP](https://www.3gpp.org) working on 6G core network standards; founder of vertciti, building [N=1 personal AI infrastructure](https://vertciti.com/en/answers/n1-personal-ai/).
 
 ## Publications
 
