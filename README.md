@@ -57,6 +57,10 @@
 
 Participates in [3GPP](https://www.3gpp.org) working on 6G core network standards; founder of vertciti, building N=1 personal AI infrastructure.
 
+## Publications
+
+Miao, Jiahui (2026). *Approval as Friction: Human Accountability Interfaces in an Agent-Operated Organization — Longitudinal Evidence from Runtime Permission Events* [Preprint, v1]. Zenodo. https://doi.org/10.5281/zenodo.25096307 — A longitudinal study of 959 runtime approval events in an agent-operated organization. Preprint; not peer reviewed. CC BY 4.0.
+
 ## Connect
 
 [X](https://x.com/Miaojiahuii) · [LinkedIn](https://www.linkedin.com/in/jiahui-miao-395b032b2/) · [vertciti.com](https://vertciti.com) · contact@vertciti.com
