@@ -13,7 +13,7 @@
 
 - [vertciti.com](https://vertciti.com) — build logs: what shipped, what broke, what it cost
 - [DealDesk](https://github.com/HUIIIM/vertciti-dealdesk) — the underwriting system, open source (MIT)
-- [EchoWatch sandbox](https://demo.vertciti.com) — the monitoring system, live demo
+- [EchoWatch](https://github.com/HUIIIM/echowatch) — the monitoring system, open source (MIT)
 - [The daily scorecard](https://github.com/HUIIIM/.github/blob/main/standards/SCORECARD.md) — every repo, graded daily, red grades included
 
 ## Building
@@ -26,14 +26,14 @@
 </a>
 
 **Live** — real-estate deal underwriting: rent roll, T12, model and IC pack in one flow. [Repository](https://github.com/HUIIIM/vertciti-dealdesk) · [Product page](https://vertciti.com/business/)
-<a href="https://demo.vertciti.com">
+<a href="https://github.com/HUIIIM/echowatch">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-echowatch-dark.png">
-    <img alt="EchoWatch — Live demo; open source (MIT). Self-hosted media monitoring that opens with a verdict. Python, FastAPI, SQLite FTS5." src="assets/card-echowatch-light.png" width="100%">
+    <img alt="EchoWatch — open source (MIT). Self-hosted media monitoring that opens with a verdict. Python, FastAPI, SQLite FTS5." src="assets/card-echowatch-light.png" width="100%">
   </picture>
 </a>
 
-**Live** — self-hosted media monitoring that opens with a verdict. [Live sandbox](https://demo.vertciti.com) · [Repository](https://github.com/HUIIIM/echowatch) — open source (MIT), v1.0.0.
+**Open source** — self-hosted media monitoring that opens with a verdict. [Repository](https://github.com/HUIIIM/echowatch) — open source (MIT), v1.0.0.
 <a href="https://vertciti.com/business/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-miao-ai-dark.png">
