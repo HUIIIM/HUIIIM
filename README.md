@@ -5,9 +5,8 @@
   </picture>
 </a>
 
-**One company, one life.** vertciti is an AI production line run in public, with one job: operating its founder's life (N=1).
+**One company, one life.** vertciti is a production line run in public, with one job: operating its founder's life (N=1).
 
-一家公司，一个人生：除了创始人本人，公司全员为 AI，不向外接任何活。
 
 **Start here**
 
