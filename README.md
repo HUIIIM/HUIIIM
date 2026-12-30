@@ -55,7 +55,7 @@
 
 ## Standards work
 
-Participates in [3GPP](https://www.3gpp.org) working on 6G core network standards; founder of vertciti, building [N=1 personal AI infrastructure](https://vertciti.com/en/answers/n1-personal-ai/).
+**Jiahui Miao** participates in [3GPP](https://www.3gpp.org) working on 6G core network standards; founder of vertciti, building [N=1 personal AI infrastructure](https://vertciti.com/en/answers/n1-personal-ai/).
 
 ## Publications
 
@@ -63,4 +63,4 @@ Miao, Jiahui (2026). *Approval as Friction: Human Accountability Interfaces in a
 
 ## Connect
 
-[X](https://x.com/Miaojiahuii) · [LinkedIn](https://www.linkedin.com/in/jiahui-miao-395b032b2/) · [vertciti.com](https://vertciti.com) · contact@vertciti.com
+[X](https://x.com/Miaojiahuii) · [LinkedIn](https://www.linkedin.com/in/jiahui-miao-395b032b2/) · [ORCID](https://orcid.org/0009-0007-6318-6489) · [vertciti.com](https://vertciti.com) · contact@vertciti.com
